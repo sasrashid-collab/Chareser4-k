@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شفا - سیستەمی نەخۆشخانە</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <div class="logo">
+                <h1>🏥 شفا</h1>
+                <p>سیستەمی بەڕێوەبردنی نەخۆشخانە</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">ناوی بەکارهێنەر</label>
+                    <input type="text" id="username" placeholder="ناوی بەکارهێنەر بنووسە" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">وشەی نهێنی</label>
+                    <input type="password" id="password" placeholder="وشەی نهێنی بنووسە" required>
+                </div>
+                
+                <button type="submit" class="btn-login">چوونەژوورەوە</button>
+            </form>
+            
+            <div class="footer">
+                <p>© ٢٠٢٦ شفا - هەموو مافەکان پارێزراون</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('بەخێر بێیت! (ئەمە Demo یە، دواتر چالاک دەکرێت)');
+        });
+    </script>
+</body>
+</html>
